@@ -1,0 +1,29 @@
+# Ignorar archivos de configuración local
+.env
+.env.local
+.env.*.local
+
+# Ignorar logs
+*.log
+
+# Ignorar archivos temporales
+*.tmp
+*.temp
+
+# Ignorar directorios de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignorar IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignorar node_modules (si hubiera)
+node_modules/
+
+# Ignorar vendor de Composer (si hubiera)
+vendor/
