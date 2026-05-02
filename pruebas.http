@@ -1,0 +1,31 @@
+### Listar todas las tareas (GET)
+GET http://localhost/proyecto1-api/listar.php
+Accept: application/json
+
+### Crear nueva tarea (POST)
+POST http://localhost/proyecto1-api/crear.php
+Content-Type: application/json
+
+{
+  "titulo": "Nueva tarea desde REST Client",
+  "descripcion": "Probando el endpoint crear",
+  "completada": false
+}
+
+### Actualizar tarea (PUT)
+PUT http://localhost/proyecto1-api/actualizar.php
+Content-Type: application/json
+
+{
+  "id": 1,
+  "titulo": "Tarea actualizada",
+  "completada": true
+}
+
+### Eliminar tarea (DELETE)
+DELETE http://localhost/proyecto1-api/eliminar.php
+Content-Type: application/json
+
+{
+  "id": 1
+}
